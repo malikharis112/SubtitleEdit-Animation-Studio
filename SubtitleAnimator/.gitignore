@@ -1,0 +1,13 @@
+.venv/
+models/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.mp3
+*.ass
+*.srt
+words.json
+studio_audio_source.txt
+*.backup
+.env

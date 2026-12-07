@@ -1,4 +1,4 @@
-﻿using Avalonia;
+using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Data;
 using Avalonia.Data.Converters;
@@ -465,6 +465,7 @@ public static class InitMenu
             Header = l.Tools,
         };
         menu.Items.Add(menuItemTools);
+        var animationStudio = new MenuItem { Header = "Animation Studio...", Command = new RelayCommand(() => { var studio = new Nikse.SubtitleEdit.Features.AnimationStudio.AnimationStudioWindow(); studio.Show(); }) }; menuItemTools.Items.Add(animationStudio); menuItemTools.Items.Add(new Separator());
         var tools = new List<MenuItem>
         {
             new MenuItem

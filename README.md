@@ -1,4 +1,26 @@
-﻿# <img src="src/ui/Assets/SE.png" alt="" width="32" height="32"> Subtitle Edit
+# Subtitle Edit - Animation Studio
+
+**Free, offline animated subtitles for Shorts, Reels and TikTok.**
+
+![Platform](https://img.shields.io/badge/Platform-Windows-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Python](https://img.shields.io/badge/Python-3.13-blue)
+
+An unofficial fork of Subtitle Edit featuring an integrated Animation Studio.
+
+### Animation Studio Features
+
+- Automatic word-level transcription
+- Five subtitle animation presets
+- Custom subtitle styling
+- Offline CPU processing
+- Animated ASS and vertical MP4 export
+
+**[Installation and Usage Guide](SubtitleAnimator/README.md)** | **[Third-Party Notices](SubtitleAnimator/THIRD_PARTY_NOTICES.md)**
+
+---
+
+## Original Subtitle Edit Project
+
+# <img src="src/ui/Assets/SE.png" alt="" width="32" height="32"> Subtitle Edit
 
 The subtitle editor :)
 
